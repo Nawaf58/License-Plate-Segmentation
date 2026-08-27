@@ -30,6 +30,6 @@ The project follows a multi-stage image enhancement and segmentation workflow:
 ## Repository Structure
 
 ```text
-├── Assignment_3_License_Plate_Segmentation.ipynb  # Main Jupyter / Colab notebook
+├── main.ipynb  # Main Jupyter / Colab notebook
 ├── NumPlate.jpeg                                  # Sample vehicle plate image
 └── README.md                                      # Documentation
